@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: "happyBirthdayTG"
+
+bot:
+  name: "happyBirthdayTG_bot"
+  token:  "7234697738:AAFOI0p76bUn8B0ijqJoDKxTv7xg4bIK0uI"
